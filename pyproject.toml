@@ -1,0 +1,37 @@
+[project]
+name = "fastapi-blog"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "hasshya1530", email = "hasshyamoorthy1530@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "aiosmtplib>=5.1.2",
+    "aiosqlite>=0.22.1",
+    "alembic>=1.19.0",
+    "boto3>=1.43.67",
+    "fastapi[standard]>=0.141.0",
+    "greenlet>=3.5.4",
+    "pillow>=12.3.0",
+    "psycopg[binary]>=3.3.4",
+    "pwdlib[argon2]>=0.3.0",
+    "pydantic-settings>=2.14.2",
+    "pyjwt>=2.13.0",
+    "sqlalchemy>=2.0.51",
+]
+
+[project.scripts]
+fastapi-blog = "fastapi_blog:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "moto[s3]>=5.2.2",
+    "pytest>=9.1.1",
+    "ruff>=0.16.0",
+]
