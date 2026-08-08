@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@neon/config": "^0.14.1",
+    "@neon/env": "^0.14.1"
+  }
+}

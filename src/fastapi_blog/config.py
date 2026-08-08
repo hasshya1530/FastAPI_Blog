@@ -9,6 +9,8 @@ class Settings(BaseSettings):
     )
 
     database_url: str
+    neon_branch: str | None = None
+    database_url_unpooled: str | None = None
 
     secret_key: SecretStr
     algorithm: str = "HS256"
